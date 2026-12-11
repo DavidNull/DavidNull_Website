@@ -31,7 +31,7 @@ export default {
               </span>
               <span class="tile__label">{{ s.label }}</span>
               <span class="tile__sub">{{ s.sub }}</span>
-              <span v-if="s.id === 'projects' && !state.projectsNotifSeen" class="tile__notif">1</span>
+              <span v-if="s.id === 'projects' && !state.projectsNotifSeen" class="tile__notif">2</span>
             </button>
           </div>
 

@@ -117,6 +117,14 @@ export const SECTIONS = [
     intro: 'Some of my personal and professional projects.',
     items: [
       {
+        title: 'planespormalaga.com',
+        meta: 'Live event and activity aggregator across Málaga province',
+        text: 'Web platform that aggregates and centralizes cultural events, plans, and activities across Málaga province by pulling and normalizing feeds from local newspapers and external event portals.',
+        tags: ['Web', 'Aggregation', 'Vercel', 'Málaga'],
+        logo: 'assets/logos/planespormalaga.png',
+        featured: true,
+      },
+      {
         title: 'NullNode',
         meta: 'A self-hosted AI platform for running and operating local LLMs',
         text: 'Local and private enterprise LLMOps platform on K3s. Implements local LLM inference with dynamic scaling (KEDA), gateway with budgets and cost control (LiteLLM), prompt cache (Redis), dedicated GenAI observability, and 100% automated deployment via GitOps with ArgoCD and Terraform.',
